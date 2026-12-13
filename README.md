@@ -2,7 +2,7 @@
 
 Automatically updated blacklist of IP addresses observed performing internet-wide scanning.
 
-**Last updated:** 2026-12-13 19:05
+**Last updated:** 2026-12-13 19:35
 **Total active IPs:** 3055
 **Retention policy:** 30 days — IPs not seen for 30+ days are automatically removed
 
@@ -13,16 +13,16 @@ Automatically updated blacklist of IP addresses observed performing internet-wid
 ## Top 10 Scanners
 | IP | Scans | Country | Types |
 |----|-------|---------|-------|
-| 198.235.24.99 | 38738 | TW | PaloAlto, ssh |
-| 216.25.89.86 | 34492 | US | PaloAlto |
-| 147.185.132.91 | 33565 | US | PaloAlto, email |
-| 216.25.89.65 | 27138 | US | PaloAlto |
-| 198.235.24.198 | 25831 | BE | PaloAlto |
-| 147.185.132.159 | 25049 | US | PaloAlto, ssh |
-| 198.235.24.52 | 23761 | TW | PaloAlto, email, ssh |
-| 147.185.132.57 | 23072 | US | PaloAlto, email |
-| 198.235.24.224 | 22366 | BE | PaloAlto, ssh |
-| 198.235.24.51 | 22219 | TW | PaloAlto, ssh |
+| 198.235.24.99 | 38747 | TW | PaloAlto, ssh |
+| 216.25.89.86 | 34504 | US | PaloAlto |
+| 147.185.132.91 | 33574 | US | PaloAlto, email |
+| 216.25.89.65 | 27146 | US | PaloAlto |
+| 198.235.24.198 | 25843 | BE | PaloAlto |
+| 147.185.132.159 | 25057 | US | PaloAlto, ssh |
+| 198.235.24.52 | 23771 | TW | PaloAlto, email, ssh |
+| 198.235.24.224 | 22373 | BE | PaloAlto, ssh |
+| 198.235.24.51 | 22225 | TW | PaloAlto, ssh |
+| 147.185.132.165 | 21330 | US | PaloAlto |
 
 ## Firewall Integration — External Dynamic Lists / Threat Feeds
 
